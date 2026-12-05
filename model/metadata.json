@@ -1,0 +1,25 @@
+{
+  "dataset": "20 Newsgroups (4 categories, headers/footers/quotes removed)",
+  "categories": [
+    "sci.space",
+    "sci.med",
+    "rec.autos",
+    "comp.graphics"
+  ],
+  "topics": [
+    "autos",
+    "computer_graphics",
+    "medicine",
+    "space"
+  ],
+  "model": "TfidfVectorizer + ComplementNB",
+  "best_alpha": 0.1,
+  "cv_macro_f1": 0.9062,
+  "train_posts": 2365,
+  "test_posts": 1575,
+  "test_accuracy": 0.8984,
+  "test_macro_f1": 0.8985,
+  "scikit_learn_version": "1.9.1",
+  "model_version": "20261205031612",
+  "trained_at": "2026-12-05T03:16:12+00:00"
+}
